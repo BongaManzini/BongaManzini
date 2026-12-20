@@ -5,7 +5,7 @@
 ### Software Developer · Informatics Student · Civic-Tech & Cybersecurity Builder
 
 <p>
-  <a href="https://bongamanzini.github.io/portfolio/">Portfolio</a> ·
+  <a href="https://bongamanzini.is-a.dev">Portfolio</a> ·
   <a href="https://github.com/BongaManzini?tab=repositories">Repositories</a> ·
   <a href="mailto:bongamanzini@users.noreply.github.com">Contact</a>
 </p>
@@ -62,11 +62,31 @@ A data project exploring political geography, deprivation, and voter participati
 </td>
 <td width="50%">
 
-### 🎮 [Indie Game Arcade](https://github.com/BongaManzini/indie-game-arcade)
+### 🎮 [Indie Game Arcade & Godot Lab](https://github.com/BongaManzini/indie-game-arcade)
 
-A unified browser arcade featuring four original playable games, designed around experimentation and polished interaction.
+Zero-dependency HTML5/WebRTC multiplayer browser arcade alongside Godot 4.3 (`HotelRun`) and Godot 4.7 (`NSA2026`) standalone games.
 
-`JavaScript` `HTML` `CSS` `Game Development`
+`JavaScript` `WebRTC` `Godot 4` `Game Development`
+
+</td>
+</tr>
+<tr>
+<td width="50%">
+
+### 🏢 [VeldStack Systems & TenderGrid](https://github.com/BongaManzini/VeldstackSystems)
+
+Local-first B2B operational suite & South African procurement intelligence platform (POPIA ZDR, SQLite FTS5, FastAPI, Next.js 15).
+
+`Next.js 15` `FastAPI` `SQLite FTS5` `POPIA ZDR`
+
+</td>
+<td width="50%">
+
+### 🎓 [CampusAccompany AI](https://github.com/BongaManzini/campusaccompany-ai)
+
+**2nd Place — DIRISA Student Datathon 2026.** Ethics-by-design student protest intelligence and early-intervention platform.
+
+`Python` `NLP` `Netlify` `Ethics-by-Design`
 
 </td>
 </tr>
@@ -114,7 +134,7 @@ If you’re interested in software that combines **engineering, research, securi
 
 <div align="center">
 
-[![Portfolio](https://img.shields.io/badge/Portfolio-111827?style=for-the-badge&logo=googlechrome&logoColor=white)](https://bongamanzini.github.io/portfolio/)
+[![Portfolio](https://img.shields.io/badge/Portfolio-111827?style=for-the-badge&logo=googlechrome&logoColor=white)](https://bongamanzini.is-a.dev)
 [![GitHub](https://img.shields.io/badge/GitHub-111827?style=for-the-badge&logo=github&logoColor=white)](https://github.com/BongaManzini)
 [![Email](https://img.shields.io/badge/Email-111827?style=for-the-badge&logo=gmail&logoColor=white)](mailto:bongamanzini@users.noreply.github.com)
 
