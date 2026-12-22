@@ -2,10 +2,10 @@
 
 # Bonga Manzini
 
-### Software Developer · Informatics Student · Civic-Tech & Cybersecurity Builder
+### Software Developer · Informatics Student · Security & Civic Tech
 
 <p>
-  <a href="https://bongamanzini.is-a.dev">Portfolio</a> ·
+  <a href="https://bongamanzini.github.io/portfolio/">Portfolio</a> ·
   <a href="https://github.com/BongaManzini?tab=repositories">Repositories</a> ·
   <a href="mailto:bongamanzini@users.noreply.github.com">Contact</a>
 </p>
@@ -16,35 +16,32 @@
 
 ---
 
-## About me
+## About
 
-I’m a BSc Informatics student from Pretoria, South Africa, building software where **technology meets real-world problems**. My work spans full-stack applications, data-driven research, cybersecurity, automation, and experimental interactive experiences.
+I'm a BSc Informatics student based in Pretoria, South Africa. Most of my repos are practical tools, coursework, hackathon builds, or experiments across full-stack web apps, data analysis, and defensive security.
 
-I especially enjoy turning complex ideas into tools people can actually use — from smarter clinic queues and community finance ledgers to threat-intelligence dashboards and browser games.
+- Currently working on: civic-tech prototypes, local-first tools, and security utilities
+- Main areas: Python, TypeScript/React, SQL, Linux, and C++/Go when performance or low-level access matters
+- Outside normal coursework: hackathons (DIRISA Datathon, UNISA), browser extensions, and small game engines
 
-- 🔭 Building: practical software, civic-tech tools, and security-focused systems
-- 🧠 Exploring: AI/ML, distributed systems, data visualisation, and defensive security
-- 🧪 Learning by: shipping prototypes, entering hackathons, and documenting research
-- ⚡ Personal theme: **useful software, thoughtful design, measurable impact**
-
-## Featured work
+## Featured projects
 
 <table>
 <tr>
 <td width="50%">
 
-### 🏥 [Public Clinic Smart Queue](https://github.com/BongaManzini/public-clinic-smart-queue)
+### [Public Clinic Smart Queue](https://github.com/BongaManzini/public-clinic-smart-queue)
 
-A virtual ticketing and USSD-triage concept designed to reduce long clinic waiting times through scheduled arrival windows.
+Virtual ticketing and USSD triage prototype aimed at cutting down long physical queues at public clinics using scheduled arrival windows.
 
-`JavaScript` `Web Design` `Civic Tech`
+`JavaScript` `HTML/CSS` `Civic Tech`
 
 </td>
 <td width="50%">
 
-### 🛡️ [IronTunnel](https://github.com/BongaManzini/irontunnel)
+### [IronTunnel](https://github.com/BongaManzini/irontunnel)
 
-A zero-trust network defence project combining packet inspection, Linux tooling, and automated firewall remediation.
+Network defense daemon and raw packet sniffer in C++ and Python with automated Linux firewall rules.
 
 `Python` `C++` `Linux` `Networking`
 
@@ -53,57 +50,55 @@ A zero-trust network defence project combining packet inspection, Linux tooling,
 <tr>
 <td width="50%">
 
-### 📊 [CivicPulse](https://github.com/BongaManzini/CivicPulse)
+### [CivicPulse](https://github.com/BongaManzini/CivicPulse)
 
-A data project exploring political geography, deprivation, and voter participation across Gauteng municipalities.
+Spatial and demographic analysis of deprivation and voter turnout across Gauteng metros ahead of the 2026 local elections.
 
-`Python` `Jupyter` `Data Analysis` `GIS`
+`Python` `Jupyter` `GIS` `Data Analysis`
 
 </td>
 <td width="50%">
 
-### 🎮 [Indie Game Arcade & Godot Lab](https://github.com/BongaManzini/indie-game-arcade)
+### [Indie Game Arcade & Godot Lab](https://github.com/BongaManzini/indie-game-arcade)
 
-Zero-dependency HTML5/WebRTC multiplayer browser arcade alongside Godot 4.3 (`HotelRun`) and Godot 4.7 (`NSA2026`) standalone games.
+Browser arcade with WebRTC peer-to-peer multiplayer alongside standalone Godot 4 games (`HotelRun` and `NSA2026`).
 
-`JavaScript` `WebRTC` `Godot 4` `Game Development`
+`JavaScript` `WebRTC` `Godot 4` `GDScript`
 
 </td>
 </tr>
 <tr>
 <td width="50%">
 
-### 🏢 [VeldStack Systems & TenderGrid](https://github.com/BongaManzini/VeldstackSystems)
+### [ImageSense OCR](https://github.com/BongaManzini/imagesense-ocr)
 
-Local-first B2B operational suite & South African procurement intelligence platform (POPIA ZDR, SQLite FTS5, FastAPI, Next.js 15).
+OpenCV + Tesseract pipeline that cleans up skewed phone photos of receipts and invoices and exports them to Excel, Xero, or Sage CSVs.
 
-`Next.js 15` `FastAPI` `SQLite FTS5` `POPIA ZDR`
+`Python` `OpenCV` `Tesseract` `Flask`
 
 </td>
 <td width="50%">
 
-### 🎓 [CampusAccompany AI](https://github.com/BongaManzini/campusaccompany-ai)
+### [CampusAccompany AI](https://github.com/BongaManzini/campusaccompany-ai)
 
-**2nd Place — DIRISA Student Datathon 2026.** Ethics-by-design student protest intelligence and early-intervention platform.
+2nd Place at the DIRISA Student Datathon 2026. Ethics-first student protest monitoring and early-intervention prototype.
 
-`Python` `NLP` `Netlify` `Ethics-by-Design`
+`Python` `NLP` `Netlify`
 
 </td>
 </tr>
 </table>
 
-## More projects worth exploring
+## Other repositories
 
 | Area | Projects |
 | --- | --- |
-| **AI & data** | [Student Risk Analytics](https://github.com/BongaManzini/bytecraft-student-risk) · [OCR Pipeline](https://github.com/BongaManzini/imagesense-ocr) · [Flotation AI Optimizer](https://github.com/BongaManzini/mintek-flotation-ai-optimizer) |
-| **Security** | [Threat Hunting Labs](https://github.com/BongaManzini/cybersecurity-threat-hunting-labs) · [UbuntuSec](https://github.com/BongaManzini/ubuntu-sec) · [Incident Response Playbooks](https://github.com/BongaManzini/incident-response-playbooks-cis) |
-| **Community tools** | [Stokvel Digital Ledger](https://github.com/BongaManzini/stokvel-digital-ledger) · [GBV Support Directory](https://github.com/BongaManzini/gbv-support-directory) · [Spaza Smart Inventory](https://github.com/BongaManzini/spaza-smart-inventory) |
-| **Interactive experiences** | [Sky App](https://github.com/BongaManzini/sky-app) · [June 16 Memorial Site](https://github.com/BongaManzini/june16-memorial-site) · [Finish the Line Trivia](https://github.com/BongaManzini/finish-the-line-trivia) |
+| **Data & ML** | [Student Risk Analytics](https://github.com/BongaManzini/bytecraft-student-risk) · [Flotation AI Optimizer](https://github.com/BongaManzini/mintek-flotation-ai-optimizer) · [Matric Results Analytics](https://github.com/BongaManzini/matric-results-analytics) |
+| **Security** | [Incident Response Playbooks & CIS Auditor](https://github.com/BongaManzini/incident-response-playbooks-cis) · [UbuntuSec](https://github.com/BongaManzini/ubuntu-sec) · [DeepSentry AI](https://github.com/BongaManzini/deep-sentry-ai) |
+| **Community & SA tools** | [Stokvel Digital Ledger](https://github.com/BongaManzini/stokvel-digital-ledger) · [GBV Support Directory](https://github.com/BongaManzini/gbv-support-directory) · [Spaza Smart Inventory](https://github.com/BongaManzini/spaza-smart-inventory) |
+| **Apps & audio** | [CrateFlow Audio Engine](https://github.com/BongaManzini/crateflow-audio-engine) · [StudyPlan Native](https://github.com/BongaManzini/studyplan-native) · [OfflineReader](https://github.com/BongaManzini/offline-reader) |
 
-## Skills & tools
-
-**Languages**
+## Stack
 
 <p>
 <img src="https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white" alt="Python" />
@@ -115,29 +110,25 @@ Local-first B2B operational suite & South African procurement intelligence platf
 <img src="https://img.shields.io/badge/Bash-4EAA25?style=flat-square&logo=gnubash&logoColor=white" alt="Bash" />
 </p>
 
-**Development** · React · Node.js · Flask · FastAPI · Go/Chi · Tailwind CSS · REST APIs · Firebase
+- **Web & App:** React, Next.js, Node.js, Flask, FastAPI, Tailwind CSS, Flutter, Kotlin
+- **Data:** Pandas, NumPy, scikit-learn, OpenCV, Jupyter, SQLite, PostgreSQL
+- **Systems & Security:** Linux, Docker, GitHub Actions, packet analysis, CIS hardening
 
-**Data & AI** · Pandas · NumPy · scikit-learn · Jupyter · Computer Vision · NLP · GIS · Streamlit
-
-**Systems & security** · Linux · Docker · GitHub Actions · Networking · Packet Analysis · Threat Hunting · Incident Response
-
-## GitHub snapshot
+## GitHub stats
 
 <div align="center">
-  <img height="165" src="https://github-readme-stats.vercel.app/api?username=BongaManzini&show_icons=true&hide_border=true&theme=transparent&rank_icon=github" alt="Bonga's GitHub statistics" />
-  <img height="165" src="https://github-readme-stats.vercel.app/api/top-langs/?username=BongaManzini&layout=compact&hide_border=true&theme=transparent&langs_count=8" alt="Most used languages" />
+  <img height="165" src="https://github-readme-stats.vercel.app/api?username=BongaManzini&show_icons=true&hide_border=true&theme=transparent&rank_icon=github" alt="GitHub stats" />
+  <img height="165" src="https://github-readme-stats.vercel.app/api/top-langs/?username=BongaManzini&layout=compact&hide_border=true&theme=transparent&langs_count=8" alt="Top languages" />
 </div>
 
-## Let’s connect
-
-If you’re interested in software that combines **engineering, research, security, and social impact**, feel free to explore my work or reach out.
+## Links
 
 <div align="center">
 
-[![Portfolio](https://img.shields.io/badge/Portfolio-111827?style=for-the-badge&logo=googlechrome&logoColor=white)](https://bongamanzini.is-a.dev)
+[![Portfolio](https://img.shields.io/badge/Portfolio-111827?style=for-the-badge&logo=googlechrome&logoColor=white)](https://bongamanzini.github.io/portfolio/)
 [![GitHub](https://img.shields.io/badge/GitHub-111827?style=for-the-badge&logo=github&logoColor=white)](https://github.com/BongaManzini)
 [![Email](https://img.shields.io/badge/Email-111827?style=for-the-badge&logo=gmail&logoColor=white)](mailto:bongamanzini@users.noreply.github.com)
 
-<sub>Built from Pretoria, South Africa 🇿🇦</sub>
+<sub>Pretoria, South Africa</sub>
 
 </div>
