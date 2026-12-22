@@ -1,6 +1,6 @@
 <div align="center">
 
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:0f172a,50:1e293b,100:0e7490&height=170&section=header&text=Bonga%20Manzini&fontSize=42&fontColor=f8fafc&fontAlignY=38&desc=BSc%20Informatics%20Student%20%E2%80%A2%20Software%2C%20Data%20%26%20Security%20Builder&descAlignY=60&descSize=16" width="100%" alt="Bonga Manzini header" />
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:0f172a,50:1e293b,100:0e7490&height=170&section=header&text=Bonga%20Manzini&fontSize=42&fontColor=f8fafc&fontAlignY=38&desc=BSc%20Informatics%20Student%20%E2%80%A2%20Rust%2C%20AI%20Engineering%20%26%20Security&descAlignY=60&descSize=16" width="100%" alt="Bonga Manzini header" />
 
 <p>
   <a href="https://bongamanzini.github.io/portfolio/"><img src="https://img.shields.io/badge/Portfolio-0f172a?style=for-the-badge&logo=googlechrome&logoColor=38bdf8" alt="Portfolio" /></a>
@@ -17,12 +17,24 @@
 
 ### Hi, I'm Bonga
 
-I'm a BSc Informatics student at UNISA based in Pretoria, South Africa. I use GitHub to document my coursework, hackathon builds, and practical tools—mostly around civic tech, data analysis, web apps, and defensive security.
+I'm a BSc Informatics student at UNISA based in Pretoria, South Africa. I use GitHub to document my coursework, hackathon builds, and practical tools—with a strong focus on **Rust projects**, **AI engineering & AI development**, civic tech, and defensive security.
 
 - **Studying:** BSc Informatics (UNISA)
-- **Focused on:** Python, TypeScript/React, SQL, Linux, and C++/Go for systems work
-- **Competitions:** 2nd Place at the DIRISA Student Datathon 2026 ([CampusAccompany AI](https://github.com/BongaManzini/campusaccompany-ai))
+- **Focused on:** Rust systems & native apps, AI engineering & AI development, Python, TypeScript/React, SQL, and Linux
 - **Portfolio:** [bongamanzini.github.io/portfolio](https://bongamanzini.github.io/portfolio/)
+
+---
+
+### Competitions & Hackathons
+
+| Event | Result / Role | Project |
+| --- | --- | --- |
+| **DIRISA Student Datathon 2026** | **2nd Place** | [CampusAccompany AI](https://github.com/BongaManzini/campusaccompany-ai) |
+| **DIRISA Student Datathon 2026** | **Qualifier** | [CivicPulse](https://github.com/BongaManzini/CivicPulse) · [Service Delivery Protests](https://github.com/BongaManzini/dirisa-service-delivery-protests) |
+| **NEMISA Discothon 2025** | Participant | [UbuntuSec](https://github.com/BongaManzini/ubuntu-sec) · [Campaign Media](https://github.com/BongaManzini/nemisa-cybersec-campaign-media) |
+| **UNISA Annual Hackathon** | Participant | [Aerial Aircraft Identifier](https://github.com/BongaManzini/aerial-aircraft-identifier) |
+| **Mintek Challenge** | Participant | [Mintek Flotation AI Optimizer](https://github.com/BongaManzini/mintek-flotation-ai-optimizer) |
+| **ByteCraft Hackathon** | Participant | [ByteCraft Student Risk](https://github.com/BongaManzini/bytecraft-student-risk) |
 
 ---
 
